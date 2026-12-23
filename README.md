@@ -46,7 +46,13 @@
 
 ---
 
-## Flutter & Dart Tech Stack
+## 🛠️ Flutter & Dart Tech Stack
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-icons-dock.svg?v=1" alt="Animated Flutter & Mobile Icon Wave Dock" width="100%" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-skills.svg?v=1" alt="Flutter & Dart Engineering Matrix" width="100%" />
@@ -55,7 +61,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,postman,sqlite,react,redux,nodejs,figma,html,css,js,python" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,gcp,sqlite,postman,androidstudio,vscode,figma,git,github,githubactions,gradle,ai,react,redux,nodejs,html,css,js,python,md&perline=11" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -69,7 +75,7 @@
 
 ---
 
-## Featured Flutter Experience & Projects
+## 📱 Featured Flutter Experience & Projects
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-showcase.svg?v=1" alt="MediNear Animated 3-Screen Flutter Feature Showcase" width="100%" />
@@ -106,7 +112,7 @@ Led a three-member team in building a bilingual (`EN` / `AR`) Flutter and Dart d
 
 ---
 
-## Education & Certifications
+## 🎓 Education & Certifications
 
 - **B.Sc. in Computer Systems and Networks Technology** — Higher Technological Institute, Beni Suef (`2022 – 2026`, *Very Good — 81.65%*)
 - **Flutter Certification Course** — Higher Technological Institute, Beni Suef
