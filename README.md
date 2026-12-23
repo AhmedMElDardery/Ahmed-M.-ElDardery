@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-typing.svg?v=2" alt="Flutter & Dart Engineering Skills" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-typing.svg?v=3" alt="Flutter & Dart Engineering Skills" width="100%" />
 </div>
 
 <br/>
@@ -79,6 +79,12 @@
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-arch.svg?v=2" alt="Flutter Clean Architecture & MediNear UI Preview" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-security-perf.svg?v=1" alt="Mobile Security, Auth Guard, and App Performance Optimization" width="100%" />
 </div>
 
 <br/>
