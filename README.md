@@ -22,7 +22,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 # Ahmed M. ElDardery — Interactive Portfolio & ATS CV
