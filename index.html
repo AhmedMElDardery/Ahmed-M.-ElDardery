@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        if (location.hash) {
+            history.replaceState(null, '', location.pathname + location.search);
+        }
+    </script>
+    <title>Ahmed M. ElDardery</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <meta name="description" content="Professional CV of Ahmed M. ElDardery.">
+
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="Ahmed M. ElDardery - Professional CV">
+    <meta property="og:description" content="Professional CV and Portfolio of Ahmed M. ElDardery.">
+    <meta property="og:image" content="assets/images/profile.jpg">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#6366f1">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/fonts-en.css">
+    <link rel="stylesheet" href="css/fonts-ar.css">
+</head>
+
+<body>
+    <div class="noise-overlay"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <h1 class="loader-name">
+                <span class="typewriter-text"></span><span class="typewriter-cursor"></span>
+            </h1>
+            <div class="loader-progress">
+                <div class="loader-progress-bar"></div>
+            </div>
+            <div class="loader-percentage">00%</div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Home"><span class="logo-name" data-en="Ahmed M. ElDardery" data-ar="أحمد محمد الدرديري">Ahmed M. ElDardery</span><span class="logo-dot">.</span></a>
+            <ul class="nav-links">
+                <button class="close-menu-btn" id="close-menu-btn" aria-label="Close Menu"><i class="fas fa-times"></i></button>
+                <li class="mobile-menu-profile">
+                    <div class="menu-profile-img">
+                        <img src="assets/images/profile.jpg" alt="Ahmed M. ElDardery" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <div class="menu-profile-name" data-en="Ahmed M. ElDardery" data-ar="أحمد محمد الدرديري">Ahmed M. ElDardery</div>
+                </li>
+                <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#about" data-en="About" data-ar="نبذة عني">About</a></li>
+                <li><a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a></li>
+                <li><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a></li>
+                <li><a href="#education" data-en="Education" data-ar="التعليم">Education</a></li>
+                <li><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme"><i class="fas fa-sun"></i></button>
+                <button id="lang-toggle" class="btn-secondary btn-lang">عربي</button>
+                <a href="#contact" class="btn-primary btn-nav open-contact-modal" data-en="Let's Talk"
+                    data-ar="تواصل معي">Let's Talk</a>
+                <button class="menu-toggle btn-icon" id="mobile-menu-btn" aria-label="Toggle Menu"><i
+                        class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <!-- Canvas for particle background -->
+        <canvas id="particle-canvas"></canvas>
+
+        <div class="hero-layout">
+            <div class="hero-content fade-in">
+                <p class="greeting" data-en="Hello, I'm" data-ar="أهلاً بك، أنا">Hello, I'm</p>
+                <h1 class="glitch-text" data-text="Ahmed M. ElDardery" data-en="Ahmed M. ElDardery" data-ar="أحمد محمد الدرديري">Ahmed M. ElDardery</h1>
+                <h2 class="role">
+                    <span class="typed-text"></span><span class="typed-cursor">&nbsp;</span>
+                </h2>
+                <p class="bio-short"
+                    data-en="Flutter Developer building maintainable cross-platform mobile applications with Clean Architecture and bilingual, responsive interfaces."
+                    data-ar="مطور Flutter أبني تطبيقات هواتف متعددة المنصات قابلة للصيانة باستخدام Clean Architecture وواجهات ثنائية اللغة ومتجاوبة.">Flutter Developer building maintainable cross-platform mobile applications with Clean Architecture and bilingual, responsive interfaces.</p>
+                <div class="hero-actions">
+                    <a href="#experience" class="btn-primary" data-en="View My Work" data-ar="شاهد أعمالي">View My
+                        Work</a>
+                    <a href="ats-cv.html?print=true" target="_blank" class="btn-secondary print-btn" data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/a-m-eldardery-2a7aa33a3" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/AhmedMElDardery" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:ahmedeldarderiamed@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://wa.me/201206118438" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-up">
+                <div class="profile-orbit-wrapper">
+                    <div class="orbit-ring-1"></div>
+                    <div class="orbit-ring-2"></div>
+                    <div class="orbit-ring-3"></div>
+                    <div class="profile-img-container">
+                        <img src="assets/images/profile.jpg" alt="Ahmed M. ElDardery"
+                            onerror="this.src='https://via.placeholder.com/400x500?text=Your+Photo+Here'">
+                    </div>
+                    <div class="floating-badge badge-1" aria-label="React Native"><i class="fab fa-react"></i></div>
+                    <div class="floating-badge badge-2" aria-label="Apple/iOS"><i class="fab fa-apple"></i></div>
+                    <div class="floating-badge badge-3" aria-label="Android"><i class="fab fa-android"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="About <span>Me</span>" data-ar="نبذة <span>عني</span>">About
+                <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-en="I am a Flutter Developer with two years of project-based experience and continuous technical learning. I build cross-platform mobile applications using Clean Architecture, feature-first organization, reusable components, and clear separation of concerns."
+                        data-ar="أنا مطور Flutter لدي سنتان من الخبرة المبنية على المشاريع والتعلم التقني المستمر. أبني تطبيقات هواتف متعددة المنصات باستخدام Clean Architecture والتنظيم بحسب الميزات والمكونات القابلة لإعادة الاستخدام والفصل الواضح للاهتمامات.">
+                        I am a Flutter Developer with two years of project-based experience and continuous technical learning.
+                        I build cross-platform mobile applications using Clean Architecture, feature-first organization,
+                        reusable components, and clear separation of concerns.</p>
+                    <p data-en="I work with Riverpod and Provider, REST APIs, Firebase, Google Maps, OCR, notifications, real-time communication, and Arabic/English localization to deliver maintainable bilingual applications."
+                        data-ar="أعمل باستخدام Riverpod وProvider وREST APIs وFirebase وGoogle Maps وOCR والإشعارات والتواصل اللحظي وتوطين العربية والإنجليزية لتقديم تطبيقات ثنائية اللغة قابلة للصيانة.">
+                        I work with Riverpod and Provider, REST APIs, Firebase, Google Maps, OCR, notifications,
+                        real-time communication, and Arabic/English localization to deliver maintainable bilingual applications.</p>
+                </div>
+                <div class="about-stats glass-card">
+                    <div class="stat-item">
+                        <h3 class="counter">2</h3>
+                        <p data-en="Years of Project Experience" data-ar="سنتا خبرة مشاريع">Years of Project Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter">4</h3>
+                        <p data-en="Years with Generative AI" data-ar="سنوات مع الذكاء الاصطناعي التوليدي">Years with Generative AI</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter">3</h3>
+                        <p data-en="MediNear Team Members Led" data-ar="أعضاء فريق MediNear بقيتهم">MediNear Team Members Led</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section alt-bg">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="Professional <span>Experience</span>"
+                data-ar="الخبرات <span>العملية</span>">Professional <span>Experience</span></h2>
+            <div class="timeline" id="experience-timeline">
+                <div class="timeline-line">
+                    <div class="timeline-progress" id="timeline-progress"></div>
+                </div>
+
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 data-en="MediNear Team Lead" data-ar="قائد فريق MediNear">MediNear Team Lead
+                            </h3>
+                            <span class="timeline-date" data-en="10 months" data-ar="10 أشهر">10 months</span>
+                        </div>
+                        <h4 class="company" data-en="MediNear - Cross-Platform Pharmacy App" data-ar="MediNear - تطبيق صيدليات متعدد المنصات">MediNear - Cross-Platform Pharmacy App</h4>
+                        <p data-en="Led a three-member team and developed a bilingual pharmacy-services demo with Clean Architecture, Riverpod/Provider, GetIt, GoRouter, Google Maps, OCR, AI assistants, Pusher chat, secure authentication, and medication alarms."
+                            data-ar="قدت فريقاً مكوناً من ثلاثة أعضاء وطورت نموذجاً ثنائي اللغة لخدمات الصيدليات باستخدام Clean Architecture وRiverpod/Provider وGetIt وGoRouter وGoogle Maps وOCR ومساعدات الذكاء الاصطناعي ودردشة Pusher والمصادقة الآمنة وتنبيهات الأدوية.">
+                            Led a three-member team and developed a bilingual pharmacy-services demo with Clean Architecture,
+                            Riverpod/Provider, GetIt, GoRouter, Google Maps, OCR, AI assistants, Pusher chat, secure authentication,
+                            and medication alarms.
+                        </p>
+                        <div class="tech-stack">
+                            <span>Flutter</span> <span>Dart</span> <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 data-en="Epic Hardware / Rose Shop Team Lead" data-ar="قائد فريق Epic Hardware وRose Shop">Epic Hardware / Rose Shop Team Lead
+                            </h3>
+                            <span class="timeline-date" data-en="4 months / 6 months" data-ar="4 أشهر / 6 أشهر">4 months / 6 months</span>
+                        </div>
+                        <h4 class="company" data-en="UI/UX Design and Front-End" data-ar="تصميم UI/UX وتطوير الواجهات">UI/UX Design and Front-End</h4>
+                        <p data-en="Led UI/UX design and front-end work for Epic Hardware for 4 months and Rose Shop for 6 months."
+                            data-ar="قدت أعمال تصميم UI/UX وتطوير الواجهات الأمامية لمشروع Epic Hardware لمدة 4 أشهر وRose Shop لمدة 6 أشهر.">
+                            Led UI/UX design and front-end work for Epic Hardware for 4 months and Rose Shop for 6 months.</p>
+                        <div class="tech-stack">
+                            <span>UI/UX</span> <span>Front-End</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="Featured <span>Projects</span>" data-ar="أبرز <span>المشاريع</span>">
+                Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="mobile-mockup">
+                        <div class="notch"></div>
+                        <div class="screen">
+                            <img src="assets/images/app1.jpg" alt="App 1" class="lightbox-target"
+                                onerror="this.src='https://via.placeholder.com/300x600/121212/6366f1?text=App+1+Screenshot'"
+                                style="cursor: zoom-in;">
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="MediNear App" data-ar="تطبيق MediNear">MediNear App</h3>
+                        <p data-en="A bilingual pharmacy-services demo for medicine availability, nearby pharmacy search, OCR prescription parsing, AI assistance, real-time chat, secure sign-in, and medication alarms."
+                            data-ar="نموذج ثنائي اللغة لخدمات الصيدليات لتوفر الأدوية، البحث عن الصيدليات القريبة، قراءة الوصفات ضوئيًا، المساعدة بالذكاء الاصطناعي، الدردشة اللحظية، تسجيل الدخول الآمن، وتنبيهات الأدوية.">
+                            A bilingual pharmacy-services demo for medicine availability, nearby pharmacy search,
+                            OCR prescription parsing, AI assistance, real-time chat, secure sign-in, and medication alarms.</p>
+                        <div class="tech-stack">
+                            <span>Flutter</span> <span>Firebase</span> <span>Google Maps</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="assets/downloads/app-release.apk" download class="btn-primary"
+                                style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fas fa-download"></i> <span
+                                    data-en="Download APK" data-ar="تحميل التطبيق">Download APK</span></a>
+                            <a href="https://drive.google.com/drive/folders/1g_0VelvicFDh6iarMYxktdIPDbieWhn1" target="_blank" rel="noopener" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i
+                                    class="fab fa-github"></i> <span data-en="Source" data-ar="الكود">Source</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="mobile-mockup">
+                        <div class="notch"></div>
+                        <div class="screen">
+                            <img src="assets/images/app2.jpg" alt="FitCoach App" class="lightbox-target"
+                                onerror="this.src='https://via.placeholder.com/300x600/121212/ff8a00?text=Fitness+App'"
+                                style="cursor: zoom-in;">
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="FitCoach Fitness App" data-ar="تطبيق FitCoach للياقة">FitCoach Fitness App</h3>
+                        <p data-en="A comprehensive health and fitness tracking application featuring daily step/water goals, personalized exercise guides, and an AI coach assistant."
+                            data-ar="تطبيق شامل لتتبع الصحة واللياقة البدنية يتميز بأهداف يومية للخطوات والمياه، وأدلة تمارين مخصصة، ومساعد مدرب ذكي.">
+                            A comprehensive health and fitness tracking application featuring daily step/water goals,
+                            personalized exercise guides, and an AI coach assistant.</p>
+                        <div class="tech-stack">
+                            <span>React Native</span> <span>Redux</span> <span>Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;"
+                                data-en="Live Demo" data-ar="معاينة حية">Live Demo</a>
+                            <a href="#" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i
+                                    class="fab fa-github"></i> <span data-en="Source" data-ar="الكود">Source</span></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section alt-bg">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="Professional <span>Highlights</span>" data-ar="أبرز <span>الخبرات المهنية</span>">
+                Professional <span>Highlights</span></h2>
+            <div class="testimonial-carousel">
+                <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="carousel-track-container">
+                    <ul class="carousel-track">
+                        <li class="carousel-slide current-slide glass-card">
+                            <div class="testimonial-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <p data-en="Led a three-member MediNear team and coordinated feature planning for a bilingual pharmacy-services demo."
+                                    data-ar="قدت فريق MediNear المكوناً من ثلاثة أعضاء ونظمت تخطيط الميزات لنموذج ثنائي اللغة لخدمات الصيدليات.">
+                                    Led a three-member MediNear team and coordinated feature planning for a bilingual pharmacy-services demo.</p>
+                                <h4 data-en="MediNear Team Leadership" data-ar="قيادة فريق MediNear">MediNear Team Leadership</h4>
+                                <span data-en="10 months" data-ar="10 أشهر">10 months</span>
+                            </div>
+                        </li>
+                        <li class="carousel-slide glass-card">
+                            <div class="testimonial-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <p data-en="Participated with the MediNear team in a Creativa competition at the Digital Egypt Innovation Center in Beni Suef."
+                                    data-ar="شاركت مع فريق MediNear في مسابقة Creativa بمركز الإبداع الرقمي مصر في بني سويف.">
+                                    Participated with the MediNear team in a Creativa competition at the Digital Egypt Innovation Center in Beni Suef.</p>
+                                <h4 data-en="Creativa Competition" data-ar="مسابقة Creativa">Creativa Competition</h4>
+                                <span data-en="Project pitching and management" data-ar="إدارة وعرض المشروع">Project pitching and management</span>
+                            </div>
+                        </li>
+                        <li class="carousel-slide glass-card">
+                            <div class="testimonial-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <p data-en="Gained experience in project management, marketing, pricing, and pitching ideas to potential investors."
+                                    data-ar="اكتسبت خبرة في إدارة المشاريع والتسويق والتسعير وعرض الأفكار على المستثمرين المحتملين.">
+                                    Gained experience in project management, marketing, pricing, and pitching ideas to potential investors.</p>
+                                <h4 data-en="Competition Exposure" data-ar="خبرة المسابقات">Competition Exposure</h4>
+                                <span data-en="East Nile Technology Zone" data-ar="منطقة شرق النيل التكنولوجية">East Nile Technology Zone</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Activity Section -->
+    <section id="github-activity" class="section">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="Open Source <span>Contributions</span>"
+                data-ar="مساهمات <span>مفتوحة المصدر</span>">Open Source <span>Contributions</span></h2>
+            <div id="github-repos" class="github-grid">
+                <p class="text-center" data-en="Loading repositories..." data-ar="جاري تحميل المستودعات...">Loading
+                    repositories...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section alt-bg">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="Education" data-ar="التعليم">Education</h2>
+            <div class="education-grid">
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3 data-en="Bachelor's Degree in Computer Systems and Networks Technology" data-ar="بكالوريوس نظم الحاسوب وتقنية الشبكات">Bachelor's Degree in Computer Systems and Networks Technology
+                    </h3>
+                    <h4 class="university" data-en="Higher Technological Institute, Beni Suef" data-ar="المعهد التكنولوجي العالي، بني سويف">Higher Technological Institute, Beni Suef</h4>
+                    <span class="edu-date">2022 - 2026</span>
+                    <p data-en="Specialization in Computer Systems and Software Preparation, Maintenance, and Development. Very Good (81.65%)."
+                        data-ar="تخصص إعداد وصيانة وتطوير أنظمة الحاسوب والبرمجيات. تقدير جيد جدًا (81.65%).">Specialization in Computer Systems and Software Preparation, Maintenance, and Development. Very Good (81.65%).</p>
+                </div>
+
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fas fa-university"></i></div>
+                    <h3 data-en="Certifications and Training" data-ar="الشهادات والتدريب">Certifications and Training</h3>
+                    <h4 class="university" data-en="Higher Technological Institute, Beni Suef" data-ar="المعهد التكنولوجي العالي، بني سويف">Higher Technological Institute, Beni Suef</h4>
+                    <span class="edu-date">Training</span>
+                    <p data-en="Flutter Certification Course, Front-End Development Summer Training, and UI/UX Design Summer Training."
+                        data-ar="دورة شهادة Flutter، والتدريب الصيفي لتطوير الواجهات الأمامية، والتدريب الصيفي لتصميم UI/UX.">
+                        Flutter Certification Course, Front-End Development Summer Training, and UI/UX Design Summer Training.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-container fade-in-up">
+            <h2 class="section-title" data-en="Core <span>Skills</span>" data-ar="المهارات <span>الأساسية</span>">Core
+                <span>Skills</span></h2>
+
+            <div class="skills-wrapper">
+                <div class="skill-category glass-card">
+                    <h3 data-en="Mobile Frameworks" data-ar="أطر عمل الهواتف">Mobile Frameworks</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Flutter / Dart</span> <span></span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Riverpod / Provider</span> <span></span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Clean Architecture / GoRouter</span> <span></span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <h3 data-en="Tools & Backend" data-ar="الأدوات والخوادم">Tools & Backend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Firebase / REST APIs</span> <span></span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Google Maps / ML Kit OCR</span> <span></span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Git / GitHub</span> <span></span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-cloud-category glass-card">
+                    <h3 data-en="Technologies" data-ar="التقنيات">Technologies</h3>
+                    <div id="skills-cloud" class="skills-cloud"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alt-bg">
+        <div class="section-container fade-in-up text-center">
+            <h2 class="section-title" data-en="Get In <span>Touch</span>" data-ar="تواصل <span>معي</span>">Get In
+                <span>Touch</span></h2>
+            <p class="contact-text"
+                data-en="I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!"
+                data-ar="أنا أبحث حاليًا عن فرص جديدة. سواء كان لديك سؤال أو تريد فقط أن تلقي التحية، سأبذل قصارى جهدي للرد عليك!">
+                I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll
+                try my best to get back to you!</p>
+            <a href="#" class="btn-primary contact-btn open-contact-modal"><span data-en="Say Hello"
+                    data-ar="أرسل رسالة">Say Hello</span> <i class="fas fa-paper-plane"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <nav id="footer-navbar" class="footer-navbar" aria-label="Footer Navbar">
+                <div class="footer-nav-container">
+                    <a href="#home" class="logo footer-logo" aria-label="Home"><span class="logo-name" data-en="Ahmed M. ElDardery" data-ar="أحمد محمد الدرديري">Ahmed M. ElDardery</span><span class="logo-dot">.</span></a>
+                    <ul class="nav-links footer-nav-links">
+                        <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="#about" data-en="About" data-ar="نبذة عني">About</a></li>
+                        <li><a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a></li>
+                        <li><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a></li>
+                        <li><a href="#education" data-en="Education" data-ar="التعليم">Education</a></li>
+                        <li><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a></li>
+                    </ul>
+                    <div class="nav-actions footer-nav-actions">
+                        <button id="footer-theme-toggle" class="btn-icon" type="button" aria-label="Toggle Theme"><i class="fas fa-sun"></i></button>
+                        <button id="footer-lang-toggle" class="btn-secondary btn-lang" type="button">عربي</button>
+                        <a href="#contact" class="btn-primary btn-nav open-contact-modal" data-en="Let's Talk" data-ar="تواصل معي">Let's Talk</a>
+                        <button id="footer-menu-toggle" class="menu-toggle btn-icon" type="button" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+                    </div>
+                </div>
+            </nav>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/a-m-eldardery-2a7aa33a3" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/AhmedMElDardery" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:ahmedeldarderiamed@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/201206118438" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p data-en="© 2026 Ahmed M. ElDardery. All rights reserved."
+                data-ar="© 2026 بشمهندس أحمد الدرديري. جميع الحقوق محفوظة.">© 2026 Ahmed M. ElDardery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="close-modal">&times;</button>
+            <h3 data-en="Send a Message" data-ar="أرسل رسالة" style="margin-bottom: 1.5rem; text-align: center;">Send a
+                Message</h3>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label data-en="Name" data-ar="الاسم">Name</label>
+                    <input id="contact-name" name="name" type="text" required>
+                </div>
+                <div class="form-group">
+                    <label data-en="Email" data-ar="البريد الإلكتروني">Email</label>
+                    <input id="contact-email" name="email" type="email" required>
+                </div>
+                <div class="form-group">
+                    <label data-en="Expected Project Budget" data-ar="الميزانية المتوقعة للمشروع">Expected Project Budget</label>
+                    <select id="contact-budget" name="budget" aria-label="Expected Project Budget">
+                        <option value="" data-en="Not specified" data-ar="غير محددة">Not specified</option>
+                        <option value="5000" data-en="EGP 5,000" data-ar="5,000 جنيه">EGP 5,000</option>
+                        <option value="10000" data-en="EGP 10,000" data-ar="10,000 جنيه">EGP 10,000</option>
+                        <option value="15000" data-en="EGP 15,000" data-ar="15,000 جنيه">EGP 15,000</option>
+                        <option value="20000" data-en="EGP 20,000" data-ar="20,000 جنيه">EGP 20,000</option>
+                        <option value="30000" data-en="EGP 30,000" data-ar="30,000 جنيه">EGP 30,000</option>
+                        <option value="50000" data-en="EGP 50,000" data-ar="50,000 جنيه">EGP 50,000</option>
+                        <option value="75000" data-en="EGP 75,000" data-ar="75,000 جنيه">EGP 75,000</option>
+                        <option value="100000" data-en="EGP 100,000" data-ar="100,000 جنيه">EGP 100,000</option>
+                        <option value="150000" data-en="EGP 150,000" data-ar="150,000 جنيه">EGP 150,000</option>
+                        <option value="negotiable" data-en="Negotiable based on project requirements" data-ar="التفاوض حسب متطلبات المشروع">Negotiable based on project requirements</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label data-en="Message" data-ar="الرسالة">Message</label>
+                    <textarea id="contact-message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;"><span data-en="Send"
+                        data-ar="إرسال">Send</span> <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="modal-overlay">
+        <span class="close-modal close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Lightbox Image">
+    </div>
+
+    <!-- Terminal Easter Egg -->
+    <div id="terminal-overlay" class="terminal-overlay">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="close-btn" id="close-terminal"></span>
+                    <span class="min-btn"></span>
+                    <span class="max-btn"></span>
+                </div>
+                <div class="terminal-title">guest@ahmed-cv:~</div>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <div class="terminal-output" id="terminal-output">
+                    <p data-en="Welcome to Ahmed M. ElDardery's Interactive Terminal."
+                        data-ar="مرحبًا بك في الطرفية التفاعلية لأحمد محمد الدرديري.">Welcome to Ahmed M. ElDardery's Interactive Terminal.</p>
+                    <p>Type 'help' to see available commands.</p>
+                </div>
+                <div class="terminal-input-line">
+                    <span class="prompt">guest@ahmed-cv:~$ </span>
+                    <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" autofocus>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Noise Overlay -->
+    <div class="noise"></div>
+
+    <!-- External JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/TagCloud@2.2.0/dist/TagCloud.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js?v=3"></script>
+
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').then(reg => {
+                    console.log('ServiceWorker registration successful');
+                }).catch(err => {
+                    console.log('ServiceWorker registration failed: ', err);
+                });
+            });
+        }
+    </script>
+</body>
+
+</html>

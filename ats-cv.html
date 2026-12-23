@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ahmed M. ElDardery - CV</title>
+    <link rel="stylesheet" href="css/fonts-en.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.5;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        .header {
+            margin-bottom: 20px;
+        }
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            color: #111;
+            margin: 0 0 5px 0;
+        }
+        .job-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #0b4b8a;
+            margin-bottom: 8px;
+        }
+        .contact-info {
+            font-size: 13px;
+            color: #555;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: center;
+        }
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .contact-info a {
+            color: #555;
+            text-decoration: none;
+        }
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #0b4b8a;
+            text-transform: uppercase;
+            border-bottom: 2px solid #0b4b8a;
+            padding-bottom: 4px;
+            margin-top: 25px;
+            margin-bottom: 12px;
+        }
+        .summary {
+            font-size: 13.5px;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+        .skills-section {
+            font-size: 13.5px;
+        }
+        .skills-section p {
+            margin: 4px 0;
+        }
+        .exp-item, .edu-item, .proj-item {
+            margin-bottom: 15px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+        .item-title {
+            font-weight: 700;
+            color: #111;
+        }
+        .item-company {
+            color: #555;
+        }
+        .item-date {
+            font-size: 13px;
+            color: #777;
+            font-style: italic;
+        }
+        .item-bullets {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 13.5px;
+        }
+        .item-bullets li {
+            margin-bottom: 3px;
+        }
+        .cert-item {
+            font-size: 13.5px;
+            margin-bottom: 4px;
+        }
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="name">Ahmed M. ElDardery</h1>
+        <div class="job-title">Flutter Developer</div>
+        <div class="contact-info">
+            <span>✉️ <a href="mailto:ahmedeldarderiamed@gmail.com">ahmedeldarderiamed@gmail.com</a></span>
+            <span>📞 01206118438, 01556181123</span>
+            <span>📍 Beni Suef, Egypt</span>
+            <span>🔗 <a href="https://linkedin.com/in/a-m-eldardery-2a7aa33a3">linkedin.com/in/a-m-eldardery-2a7aa33a3</a></span>
+            <span>💻 <a href="https://github.com/AhmedMElDardery">github.com/AhmedMElDardery</a></span>
+        </div>
+    </div>
+
+    <div class="section-title">PROFESSIONAL SUMMARY</div>
+    <div class="summary">
+        Flutter Developer with two years of project-based experience and continuous technical learning, focused on building cross-platform mobile applications with Flutter and Dart. Apply Clean Architecture, feature-first organization, reusable components, and separation of concerns to create maintainable applications. Experienced in state management with Riverpod and Provider, REST API integration, asynchronous programming, JSON handling, and mobile services such as Firebase, Google Maps, OCR, notifications, and real-time communication. Led a three-member team on MediNear and bring four years of hands-on experience with generative AI tools, prompt writing, and refinement.
+    </div>
+
+    <div class="section-title">TECHNICAL SKILLS</div>
+    <div class="skills-section">
+        <p><strong>Flutter:</strong> Flutter, Dart, Material 3, responsive UI, Git, GitHub</p>
+        <p><strong>Architecture and State:</strong> Clean Architecture, Feature-First, Riverpod, Provider/ChangeNotifier, GetX, GetIt, GoRouter</p>
+        <p><strong>APIs and Services:</strong> REST APIs, Dio, Firebase, Pusher Channels, Gemini API, Groq API</p>
+        <p><strong>Mobile Integrations:</strong> Google Maps, Geolocator, Google ML Kit OCR, Hive, SQL/Sqflite, Flutter Secure Storage, SharedPreferences, OneSignal, Local Notifications, Alarm, Timezone, Arabic/English Localization, RTL/LTR</p>
+        <p><strong>AI:</strong> Generative AI, Prompt Engineering (4 years)</p>
+    </div>
+
+    <div class="section-title">EXPERIENCE</div>
+    
+    <div class="exp-item">
+        <div class="item-header">
+            <div><span class="item-title">MediNear | Cross-Platform Pharmacy App</span> <span class="item-company">| Team Lead</span></div>
+            <div class="item-date">10 months</div>
+        </div>
+        <ul class="item-bullets">
+            <li>Led a three-member team in building a Flutter and Dart demo app for pharmacy discovery and services.</li>
+            <li>Structured features with Clean Architecture across Data, Domain, and Presentation layers; used Riverpod/Provider, GetIt, and GoRouter.</li>
+            <li>Developed medicine-availability and nearby-pharmacy search with Google Maps and Geolocator, including permission handling, fallback locations, cached markers, and recent searches.</li>
+            <li>Used Google ML Kit OCR for prescription text and medicine-name recognition.</li>
+            <li>Integrated Gemini and Groq for a bilingual AI assistant and Pusher real-time chat with media sharing and read receipts.</li>
+            <li>Added secure token storage, Google/Facebook sign-in, cached-session restore, and medication alarms.</li>
+        </ul>
+    </div>
+
+    <div class="exp-item">
+        <div class="item-header">
+            <div><span class="item-title">Epic Hardware</span> <span class="item-company">| UI/UX Design and Front-End, Team Lead</span></div>
+            <div class="item-date">4 months</div>
+        </div>
+    </div>
+
+    <div class="exp-item">
+        <div class="item-header">
+            <div><span class="item-title">Rose Shop</span> <span class="item-company">| UI/UX Design and Front-End, Team Lead</span></div>
+            <div class="item-date">6 months</div>
+        </div>
+    </div>
+
+    <div class="section-title">PROJECTS</div>
+
+    <div class="proj-item">
+        <div class="item-bullets" style="list-style-type: none; padding-left: 0;">
+            <li style="margin-bottom: 8px;"><strong>MediNear</strong> — Cross-platform pharmacy app for pharmacy discovery, medicine availability, OCR, bilingual AI assistance, real-time chat, secure sign-in, and medication alarms.</li>
+            <li style="margin-bottom: 8px;"><strong>FitCoach Fitness App</strong> — Health and fitness tracking application with daily step and water goals, personalized exercise guides, and an AI coach. Built using React Native, Redux, and Node.js.</li>
+            <li style="margin-bottom: 8px;"><strong>Epic Hardware</strong> — UI/UX design and front-end project led for 4 months.</li>
+            <li><strong>Rose Shop</strong> — UI/UX design and front-end project led for 6 months.</li>
+        </div>
+    </div>
+
+    <div class="section-title">EDUCATION</div>
+    
+    <div class="edu-item">
+        <div class="item-header">
+            <div><span class="item-title">Bachelor's Degree in Computer Systems and Networks Technology</span> <span class="item-company">| Higher Technological Institute, Beni Suef</span></div>
+            <div class="item-date">2022 – 2026</div>
+        </div>
+        <ul class="item-bullets">
+            <li>Specialization in Computer Systems and Software Preparation, Maintenance, and Development.</li>
+            <li>Very Good (81.65%).</li>
+        </ul>
+    </div>
+
+    <div class="section-title">CERTIFICATIONS, TRAINING, AND EVENTS</div>
+    <div class="cert-item">Flutter Certification Course | Higher Technological Institute, Beni Suef</div>
+    <div class="cert-item">Front-End Development Summer Training</div>
+    <div class="cert-item">UI/UX Design Summer Training</div>
+    <div class="cert-item">AICatalyst 2026 | AI Event Attendee | Egypt University of Informatics (EUI) | 29 August 2026</div>
+
+    <div class="section-title">LANGUAGES</div>
+    <div class="cert-item">
+        <strong>Arabic</strong> — Native &nbsp;&nbsp;&nbsp;&nbsp; <strong>English</strong> — Very Good
+    </div>
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('print') === 'true') {
+                setTimeout(() => {
+                    window.print();
+                }, 500);
+            }
+        };
+    </script>
+</body>
+</html>

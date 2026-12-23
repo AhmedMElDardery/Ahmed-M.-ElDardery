@@ -1,0 +1,23 @@
+/*
+ * Arabic language font settings.
+ * Cairo is loaded by the existing Google Fonts stylesheet in index.html.
+ */
+html[lang="ar"] body,
+html[lang="ar"] body *:not(.fa):not(.fas):not(.fab):not(.far):not(.fal):not(.fad):not(.fat) {
+    font-family: "Cairo", sans-serif !important;
+}
+
+html[lang="ar"] body {
+    line-height: 1.85;
+    word-spacing: 0.02em;
+}
+
+html[lang="ar"] p,
+html[lang="ar"] .timeline-content p,
+html[lang="ar"] .project-content p,
+html[lang="ar"] .testimonial-content p,
+html[lang="ar"] .education-card p,
+html[lang="ar"] .repo-card p,
+html[lang="ar"] .contact-text {
+    line-height: 1.85;
+}

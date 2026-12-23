@@ -1,0 +1,30 @@
+/*
+ * English language font settings.
+ */
+@font-face {
+    font-family: "Intro";
+    src: url("../assets/fonts/intro-demo-black-caps.woff") format("woff");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+html[lang="en"] body,
+html[lang="en"] body *:not(.fa):not(.fas):not(.fab):not(.far):not(.fal):not(.fad):not(.fat) {
+    font-family: "Intro", "Outfit", sans-serif !important;
+}
+
+html[lang="en"] body {
+    line-height: 1.65;
+    letter-spacing: 0;
+}
+
+html[lang="en"] p,
+html[lang="en"] .timeline-content p,
+html[lang="en"] .project-content p,
+html[lang="en"] .testimonial-content p,
+html[lang="en"] .education-card p,
+html[lang="en"] .repo-card p,
+html[lang="en"] .contact-text {
+    line-height: 1.65;
+}
