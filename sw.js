@@ -1,11 +1,15 @@
-const CACHE_NAME = 'cv-cache-v3';
+const CACHE_NAME = 'cv-cache-v4';
 const urlsToCache = [
   './',
   './index.html',
-  './css/style.css',
+  './ats-cv.html',
+  './manifest.json',
+  './css/style.css?v=3',
   './css/fonts-ar.css',
   './css/fonts-en.css',
-  './js/script.js',
+  './js/script.js?v=3',
+  './assets/favicon.png',
+  './assets/images/profile.jpg',
   './assets/fonts/intro-demo-black-caps.woff'
 ];
 
@@ -34,9 +38,17 @@ self.addEventListener('activate', event => {
 });
 
 self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET') return;
+
   event.respondWith(
-    fetch(event.request).catch(() => {
-      return caches.match(event.request);
+    fetch(event.request).catch(async () => {
+      const cached = await caches.match(event.request, { ignoreSearch: true });
+      if (cached) return cached;
+      if (event.request.mode === 'navigate') {
+        const fallback = await caches.match('./index.html');
+        if (fallback) return fallback;
+      }
+      return Response.error();
     })
   );
 });

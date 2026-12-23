@@ -175,34 +175,36 @@ document.addEventListener('DOMContentLoaded', () => {
     const cursorDot = document.querySelector('.cursor-dot');
     const cursorOutline = document.querySelector('.cursor-outline');
 
-    window.addEventListener('mousemove', (e) => {
-        const posX = e.clientX;
-        const posY = e.clientY;
+    if (cursorDot && cursorOutline) {
+        window.addEventListener('mousemove', (e) => {
+            const posX = e.clientX;
+            const posY = e.clientY;
 
-        cursorDot.style.left = `${posX}px`;
-        cursorDot.style.top = `${posY}px`;
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
 
-        // Animate the outline slightly slower
-        cursorOutline.animate({
-            left: `${posX}px`,
-            top: `${posY}px`
-        }, { duration: 100, fill: "forwards" });
-    });
-
-    // Add hover effect to links and buttons
-    const hoverables = document.querySelectorAll('a, button');
-    hoverables.forEach(el => {
-        el.addEventListener('mouseenter', () => {
-            cursorOutline.classList.add('hovering');
+            // Animate the outline slightly slower
+            cursorOutline.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 100, fill: "forwards" });
         });
-        el.addEventListener('mouseleave', () => {
-            cursorOutline.classList.remove('hovering');
-            // Reset magnetic transform if any
-            gsap.to(el, { duration: 0.3, x: 0, y: 0, ease: "power2.out" });
+
+        // Add hover effect to links and buttons
+        const hoverables = document.querySelectorAll('a, button');
+        hoverables.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursorOutline.classList.add('hovering');
+            });
+            el.addEventListener('mouseleave', () => {
+                cursorOutline.classList.remove('hovering');
+                // Reset magnetic transform if any
+                gsap.to(el, { duration: 0.3, x: 0, y: 0, ease: "power2.out" });
+            });
+
+            // Magnetic effect for primary buttons (Removed based on user request)
         });
-        
-        // Magnetic effect for primary buttons (Removed based on user request)
-    });
+    }
 
     // --- Dynamic Glass Card Glow ---
     const glassCards = document.querySelectorAll('.glass-card');
@@ -269,55 +271,57 @@ document.addEventListener('DOMContentLoaded', () => {
     const footerLangToggle = document.getElementById('footer-lang-toggle');
     let currentLang = 'en';
 
-    langToggleBtn.addEventListener('click', () => {
-        playClickSound();
-        currentLang = currentLang === 'en' ? 'ar' : 'en';
-        
-        // Change HTML dir and lang
-        document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-        document.documentElement.lang = currentLang;
+    if (langToggleBtn) {
+        langToggleBtn.addEventListener('click', () => {
+            playClickSound();
+            currentLang = currentLang === 'en' ? 'ar' : 'en';
+            
+            // Change HTML dir and lang
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.documentElement.lang = currentLang;
 
-        // Change button text
-        langToggleBtn.innerText = currentLang === 'en' ? 'عربي' : 'English';
-        if (footerLangToggle) {
-            footerLangToggle.innerText = currentLang === 'en' ? 'عربي' : 'English';
-        }
+            // Change button text
+            langToggleBtn.innerText = currentLang === 'en' ? 'عربي' : 'English';
+            if (footerLangToggle) {
+                footerLangToggle.innerText = currentLang === 'en' ? 'عربي' : 'English';
+            }
 
-        // Update Typing Effect strings
-        currentTextArray = currentLang === 'ar' ? textArrayAr : textArray;
-        clearTimeout(typeTimeout);
-        isDeleting = false;
-        charIndex = 0;
-        textArrayIndex = 0;
-        if(document.querySelector('.typed-text')) document.querySelector('.typed-text').textContent = '';
-        setTimeout(type, 500);
+            // Update Typing Effect strings
+            currentTextArray = currentLang === 'ar' ? textArrayAr : textArray;
+            clearTimeout(typeTimeout);
+            isDeleting = false;
+            charIndex = 0;
+            textArrayIndex = 0;
+            if(document.querySelector('.typed-text')) document.querySelector('.typed-text').textContent = '';
+            typeTimeout = setTimeout(type, 500);
 
-        // Translate all elements with data-en and data-ar
-        const translatableElements = document.querySelectorAll('[data-en][data-ar]');
-        translatableElements.forEach(el => {
-            el.innerHTML = el.getAttribute(`data-${currentLang}`);
-            if (el.classList.contains('glitch-text')) {
-                el.dataset.text = el.textContent;
+            // Translate all elements with data-en and data-ar
+            const translatableElements = document.querySelectorAll('[data-en][data-ar]');
+            translatableElements.forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${currentLang}`);
+                if (el.classList.contains('glitch-text')) {
+                    el.dataset.text = el.textContent;
+                }
+            });
+
+            const budgetSelect = document.getElementById('contact-budget');
+            if (budgetSelect) {
+                budgetSelect.setAttribute('aria-label', currentLang === 'ar'
+                    ? 'الميزانية المتوقعة للمشروع'
+                    : 'Expected Project Budget');
+            }
+
+            document.querySelectorAll('img[alt="Ahmed M. ElDardery"], img[alt="أحمد محمد الدرديري"]').forEach(img => {
+                img.alt = currentLang === 'ar' ? 'أحمد محمد الدرديري' : 'Ahmed M. ElDardery';
+            });
+
+            if (backToTopButton) {
+                backToTopButton.setAttribute('aria-label', currentLang === 'ar' ? 'العودة إلى أعلى الصفحة' : 'Back to top');
             }
         });
+    }
 
-        const budgetSelect = document.getElementById('contact-budget');
-        if (budgetSelect) {
-            budgetSelect.setAttribute('aria-label', currentLang === 'ar'
-                ? 'الميزانية المتوقعة للمشروع'
-                : 'Expected Project Budget');
-        }
-
-        document.querySelectorAll('img[alt="Ahmed M. ElDardery"], img[alt="أحمد محمد الدرديري"]').forEach(img => {
-            img.alt = currentLang === 'ar' ? 'أحمد محمد الدرديري' : 'Ahmed M. ElDardery';
-        });
-
-        if (backToTopButton) {
-            backToTopButton.setAttribute('aria-label', currentLang === 'ar' ? 'العودة إلى أعلى الصفحة' : 'Back to top');
-        }
-    });
-
-    if (footerLangToggle) {
+    if (footerLangToggle && langToggleBtn) {
         footerLangToggle.addEventListener('click', () => {
             langToggleBtn.click();
         });
@@ -325,21 +329,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Theme Toggle ---
     const themeToggleBtn = document.getElementById('theme-toggle');
-    const themeIcon = themeToggleBtn.querySelector('i');
+    const themeIcon = themeToggleBtn ? themeToggleBtn.querySelector('i') : null;
     const footerThemeToggle = document.getElementById('footer-theme-toggle');
     const footerThemeIcon = footerThemeToggle ? footerThemeToggle.querySelector('i') : null;
 
     const syncThemeIcons = (isLight) => {
         if (isLight) {
-            themeIcon.classList.remove('fa-sun');
-            themeIcon.classList.add('fa-moon');
+            if (themeIcon) {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+            }
             if (footerThemeIcon) {
                 footerThemeIcon.classList.remove('fa-sun');
                 footerThemeIcon.classList.add('fa-moon');
             }
         } else {
-            themeIcon.classList.remove('fa-moon');
-            themeIcon.classList.add('fa-sun');
+            if (themeIcon) {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+            }
             if (footerThemeIcon) {
                 footerThemeIcon.classList.remove('fa-moon');
                 footerThemeIcon.classList.add('fa-sun');
@@ -354,21 +362,23 @@ document.addEventListener('DOMContentLoaded', () => {
         syncThemeIcons(true);
     }
 
-    themeToggleBtn.addEventListener('click', () => {
-        playClickSound();
-        const currentTheme = document.documentElement.getAttribute('data-theme');
-        if (currentTheme === 'light') {
-            document.documentElement.removeAttribute('data-theme');
-            localStorage.setItem('theme', 'dark');
-            syncThemeIcons(false);
-        } else {
-            document.documentElement.setAttribute('data-theme', 'light');
-            localStorage.setItem('theme', 'light');
-            syncThemeIcons(true);
-        }
-    });
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+            playClickSound();
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            if (currentTheme === 'light') {
+                document.documentElement.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'dark');
+                syncThemeIcons(false);
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+                syncThemeIcons(true);
+            }
+        });
+    }
 
-    if (footerThemeToggle) {
+    if (footerThemeToggle && themeToggleBtn) {
         footerThemeToggle.addEventListener('click', () => {
             themeToggleBtn.click();
         });
@@ -409,13 +419,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
-    });
+    if (navbar) {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    }
 
     // --- Active Navigation Indicator ---
     const navigationSections = ['home', 'about', 'experience', 'projects', 'education', 'skills', 'contact']
@@ -492,7 +504,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const scrollProgress = document.getElementById('scroll-progress');
     window.addEventListener('scroll', () => {
         const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const progressHeight = (window.scrollY / totalHeight) * 100;
+        const progressHeight = totalHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / totalHeight) * 100)) : 0;
         if (scrollProgress) {
             scrollProgress.style.width = `${progressHeight}%`;
         }
@@ -566,7 +578,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     
     if (typedTextSpan) {
-        setTimeout(type, 500);
+        typeTimeout = setTimeout(type, 500);
     }
 
     // --- Contact Modal ---
@@ -583,9 +595,11 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        closeModalBtn.addEventListener('click', () => {
-            contactModal.classList.remove('active');
-        });
+        if (closeModalBtn) {
+            closeModalBtn.addEventListener('click', () => {
+                contactModal.classList.remove('active');
+            });
+        }
 
         contactModal.addEventListener('click', (e) => {
             if (e.target === contactModal) {
@@ -678,9 +692,11 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        closeLightboxBtn.addEventListener('click', () => {
-            lightbox.classList.remove('active');
-        });
+        if (closeLightboxBtn) {
+            closeLightboxBtn.addEventListener('click', () => {
+                lightbox.classList.remove('active');
+            });
+        }
 
         lightbox.addEventListener('click', (e) => {
             if (e.target === lightbox) {
@@ -754,7 +770,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const cmdLine = document.createElement('p');
-        cmdLine.innerHTML = `<span style="color:#fff;">guest@ahmed-cv:~$</span> ${cmd}`;
+        const promptSpan = document.createElement('span');
+        promptSpan.style.color = '#fff';
+        promptSpan.textContent = 'guest@ahmed-cv:~$';
+        cmdLine.appendChild(promptSpan);
+        cmdLine.appendChild(document.createTextNode(` ${cmd}`));
         
         const resLine = document.createElement('p');
         resLine.textContent = response;
@@ -778,19 +798,25 @@ document.addEventListener('DOMContentLoaded', () => {
             track.style.transform = `translateX(${currentIndex * 100 * direction}%)`;
         };
 
-        nextButton.addEventListener('click', () => {
-            currentIndex = (currentIndex + 1) % slides.length;
-            updateSlidePosition();
-        });
+        if (nextButton) {
+            nextButton.addEventListener('click', () => {
+                currentIndex = (currentIndex + 1) % slides.length;
+                updateSlidePosition();
+            });
+        }
 
-        prevButton.addEventListener('click', () => {
-            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
-            updateSlidePosition();
-        });
+        if (prevButton) {
+            prevButton.addEventListener('click', () => {
+                currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+                updateSlidePosition();
+            });
+        }
         
-        langToggleBtn.addEventListener('click', () => {
-            setTimeout(updateSlidePosition, 50);
-        });
+        if (langToggleBtn) {
+            langToggleBtn.addEventListener('click', () => {
+                setTimeout(updateSlidePosition, 50);
+            });
+        }
     }
 
     // --- GitHub Integration ---
@@ -799,10 +825,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if(githubReposContainer) {
         fetch(`https://api.github.com/users/${githubUsername}/repos?sort=updated&per_page=3`)
-            .then(response => response.json())
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`GitHub API error: ${response.status}`);
+                }
+                return response.json();
+            })
             .then(data => {
                 githubReposContainer.innerHTML = '';
-                if(data.length === 0) {
+                if(!Array.isArray(data) || data.length === 0) {
                     githubReposContainer.innerHTML = '<p class="text-center">No repositories found.</p>';
                     return;
                 }
@@ -810,16 +841,49 @@ document.addEventListener('DOMContentLoaded', () => {
                     const repoCard = document.createElement('a');
                     repoCard.href = repo.html_url;
                     repoCard.target = '_blank';
+                    repoCard.rel = 'noopener noreferrer';
                     repoCard.className = 'repo-card glass-card';
-                    repoCard.innerHTML = `
-                        <h3><i class="fab fa-github"></i> ${repo.name}</h3>
-                        <p>${repo.description || 'No description available.'}</p>
-                        <div class="repo-stats">
-                            ${repo.language ? `<span><i class="fas fa-circle" style="color: var(--accent-primary); font-size: 0.6rem;"></i> ${repo.language}</span>` : ''}
-                            <span><i class="fas fa-star"></i> ${repo.stargazers_count}</span>
-                            <span><i class="fas fa-code-branch"></i> ${repo.forks_count}</span>
-                        </div>
-                    `;
+
+                    const title = document.createElement('h3');
+                    const ghIcon = document.createElement('i');
+                    ghIcon.className = 'fab fa-github';
+                    title.appendChild(ghIcon);
+                    title.appendChild(document.createTextNode(` ${repo.name}`));
+
+                    const desc = document.createElement('p');
+                    desc.textContent = repo.description || 'No description available.';
+
+                    const stats = document.createElement('div');
+                    stats.className = 'repo-stats';
+
+                    if (repo.language) {
+                        const langSpan = document.createElement('span');
+                        const dotIcon = document.createElement('i');
+                        dotIcon.className = 'fas fa-circle';
+                        dotIcon.style.color = 'var(--accent-primary)';
+                        dotIcon.style.fontSize = '0.6rem';
+                        langSpan.appendChild(dotIcon);
+                        langSpan.appendChild(document.createTextNode(` ${repo.language}`));
+                        stats.appendChild(langSpan);
+                    }
+
+                    const starSpan = document.createElement('span');
+                    const starIcon = document.createElement('i');
+                    starIcon.className = 'fas fa-star';
+                    starSpan.appendChild(starIcon);
+                    starSpan.appendChild(document.createTextNode(` ${repo.stargazers_count}`));
+                    stats.appendChild(starSpan);
+
+                    const forkSpan = document.createElement('span');
+                    const forkIcon = document.createElement('i');
+                    forkIcon.className = 'fas fa-code-branch';
+                    forkSpan.appendChild(forkIcon);
+                    forkSpan.appendChild(document.createTextNode(` ${repo.forks_count}`));
+                    stats.appendChild(forkSpan);
+
+                    repoCard.appendChild(title);
+                    repoCard.appendChild(desc);
+                    repoCard.appendChild(stats);
                     githubReposContainer.appendChild(repoCard);
                 });
             })
@@ -860,111 +924,113 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Particle Canvas Background ---
     const canvas = document.getElementById('particle-canvas');
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas ? canvas.getContext('2d') : null;
     
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-
-    let particlesArray = [];
-    const numberOfParticles = window.innerWidth < 768 ? 40 : 100;
-
-    class Particle {
-        constructor() {
-            this.x = Math.random() * canvas.width;
-            this.y = Math.random() * canvas.height;
-            this.size = Math.random() * 2 + 1;
-            this.speedX = Math.random() * 1 - 0.5;
-            this.speedY = Math.random() * 1 - 0.5;
-        }
-        update() {
-            this.x += this.speedX;
-            this.y += this.speedY;
-
-            if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
-            if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
-        }
-        draw() {
-            ctx.fillStyle = 'rgba(99, 102, 241, 0.5)';
-            ctx.beginPath();
-            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-            ctx.fill();
-        }
-    }
-
-    // Mouse interaction for particles
-    let mouse = {
-        x: null,
-        y: null,
-        radius: 150
-    };
-
-    window.addEventListener('mousemove', (event) => {
-        mouse.x = event.clientX;
-        mouse.y = event.clientY;
-    });
-    
-    window.addEventListener('mouseout', () => {
-        mouse.x = undefined;
-        mouse.y = undefined;
-    });
-
-    function initParticles() {
-        particlesArray = [];
-        for (let i = 0; i < numberOfParticles; i++) {
-            particlesArray.push(new Particle());
-        }
-    }
-
-    function connectParticles() {
-        for (let a = 0; a < particlesArray.length; a++) {
-            // Mouse Repel Effect
-            if (mouse.x != null && mouse.y != null) {
-                let dx = particlesArray[a].x - mouse.x;
-                let dy = particlesArray[a].y - mouse.y;
-                let distance = Math.sqrt(dx * dx + dy * dy);
-                if (distance < mouse.radius) {
-                    const forceDirectionX = dx / distance;
-                    const forceDirectionY = dy / distance;
-                    const force = (mouse.radius - distance) / mouse.radius;
-                    particlesArray[a].x += forceDirectionX * force * 3;
-                    particlesArray[a].y += forceDirectionY * force * 3;
-                }
-            }
-
-            for (let b = a; b < particlesArray.length; b++) {
-                let distance = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x))
-                + ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
-                
-                if (distance < (canvas.width/7) * (canvas.height/7)) {
-                    let opacityValue = 1 - (distance/20000);
-                    ctx.strokeStyle = `rgba(168, 85, 247, ${opacityValue})`;
-                    ctx.lineWidth = 1;
-                    ctx.beginPath();
-                    ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
-                    ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
-                    ctx.stroke();
-                }
-            }
-        }
-    }
-
-    function animateParticles() {
-        requestAnimationFrame(animateParticles);
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-        for (let i = 0; i < particlesArray.length; i++) {
-            particlesArray[i].update();
-            particlesArray[i].draw();
-        }
-        connectParticles();
-    }
-
-    initParticles();
-    animateParticles();
-
-    window.addEventListener('resize', () => {
+    if (canvas && ctx) {
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
+
+        let particlesArray = [];
+        const numberOfParticles = window.innerWidth < 768 ? 40 : 100;
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 1;
+                this.speedX = Math.random() * 1 - 0.5;
+                this.speedY = Math.random() * 1 - 0.5;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+                if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+            }
+            draw() {
+                ctx.fillStyle = 'rgba(99, 102, 241, 0.5)';
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // Mouse interaction for particles
+        let mouse = {
+            x: null,
+            y: null,
+            radius: 150
+        };
+
+        window.addEventListener('mousemove', (event) => {
+            mouse.x = event.clientX;
+            mouse.y = event.clientY;
+        });
+        
+        window.addEventListener('mouseout', () => {
+            mouse.x = undefined;
+            mouse.y = undefined;
+        });
+
+        function initParticles() {
+            particlesArray = [];
+            for (let i = 0; i < numberOfParticles; i++) {
+                particlesArray.push(new Particle());
+            }
+        }
+
+        function connectParticles() {
+            for (let a = 0; a < particlesArray.length; a++) {
+                // Mouse Repel Effect
+                if (mouse.x != null && mouse.y != null) {
+                    let dx = particlesArray[a].x - mouse.x;
+                    let dy = particlesArray[a].y - mouse.y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance > 0 && distance < mouse.radius) {
+                        const forceDirectionX = dx / distance;
+                        const forceDirectionY = dy / distance;
+                        const force = (mouse.radius - distance) / mouse.radius;
+                        particlesArray[a].x += forceDirectionX * force * 3;
+                        particlesArray[a].y += forceDirectionY * force * 3;
+                    }
+                }
+
+                for (let b = a; b < particlesArray.length; b++) {
+                    let distance = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x))
+                    + ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
+                    
+                    if (distance < (canvas.width/7) * (canvas.height/7)) {
+                        let opacityValue = 1 - (distance/20000);
+                        ctx.strokeStyle = `rgba(168, 85, 247, ${opacityValue})`;
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+                        ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        function animateParticles() {
+            requestAnimationFrame(animateParticles);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+                particlesArray[i].draw();
+            }
+            connectParticles();
+        }
+
         initParticles();
-    });
+        animateParticles();
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            initParticles();
+        });
+    }
 });
