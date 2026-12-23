@@ -132,5 +132,5 @@ Led a three-member team in building a bilingual (`EN` / `AR`) Flutter and Dart d
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-footer.svg?v=2" alt="Built with Flutter and Dart" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-footer.svg?v=3" alt="Let's Build Fast, Secure Flutter Apps Together — Ahmed M. ElDardery" width="100%" />
 </div>
