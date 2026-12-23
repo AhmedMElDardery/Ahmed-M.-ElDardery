@@ -1,8 +1,30 @@
-# Ahmed M. ElDardery — Flutter & Dart Developer
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-hero.svg?v=2" alt="Ahmed M. ElDardery — Flutter & Dart Developer" width="100%" />
+</div>
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-GitHub%20Pages-6366f1?style=for-the-badge&logo=github)](https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/)
-[![ATS CV](https://img.shields.io/badge/ATS%20CV-Printable-0b4b8a?style=for-the-badge)](https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/ats-cv.html)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/a-m-eldardery-2a7aa33a3)
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-typing.svg?v=2" alt="Flutter & Dart Engineering Skills" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/"><img src="https://img.shields.io/badge/Live_Portfolio-02569B?style=for-the-badge&logo=flutter&logoColor=54C5F8" alt="Live Portfolio"/></a>
+  <a href="https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/ats-cv.html"><img src="https://img.shields.io/badge/ATS_Printable_CV-0175C2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="ATS Printable CV"/></a>
+  <a href="https://linkedin.com/in/a-m-eldardery-2a7aa33a3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+  <a href="mailto:ahmedeldarderiamed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=54C5F8" alt="Email"/></a>
+  <a href="https://github.com/AhmedMElDardery/Ahmed-M.-ElDardery/raw/main/assets/downloads/app-release.apk"><img src="https://img.shields.io/badge/MediNear_APK-00897B?style=for-the-badge&logo=android&logoColor=white" alt="Download MediNear APK"/></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+</div>
+
+# Ahmed M. ElDardery — Interactive Portfolio & ATS CV
 
 **Flutter Developer** with **two years of project-based experience** building maintainable, cross-platform mobile applications with **Flutter & Dart**, applying **Clean Architecture**, feature-first organization, reusable components, and clear separation of concerns — plus **four years of hands-on experience** with generative AI tools and prompt engineering.
 
@@ -12,13 +34,24 @@
 
 - **Interactive Portfolio (EN / AR):** https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/
 - **ATS-Friendly Printable CV:** https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/ats-cv.html
+- **PDF Resume:** [`Ahmed_ElDardery_Flutter_CV_EN2.pdf`](Ahmed_ElDardery_Flutter_CV_EN2.pdf)
 - **Email:** ahmedeldarderiamed@gmail.com
 - **LinkedIn:** https://linkedin.com/in/a-m-eldardery-2a7aa33a3
 - **GitHub:** https://github.com/AhmedMElDardery
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-about.svg?v=1" alt="About Ahmed M. ElDardery" width="100%" />
+</div>
+
 ---
 
 ## Flutter & Dart Tech Stack
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-skills.svg?v=1" alt="Flutter & Dart Engineering Matrix" width="100%" />
+</div>
+
+<br/>
 
 | Category | Technologies & Practices |
 | :--- | :--- |
@@ -30,6 +63,12 @@
 ---
 
 ## Featured Flutter Experience & Projects
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-arch.svg?v=2" alt="Flutter Clean Architecture & MediNear UI Preview" width="100%" />
+</div>
+
+<br/>
 
 ### MediNear — Cross-Platform Pharmacy App (`Team Lead` · 10 months)
 Led a three-member team in building a bilingual (`EN` / `AR`) Flutter and Dart demo application for pharmacy discovery and healthcare services:
@@ -59,8 +98,14 @@ Led a three-member team in building a bilingual (`EN` / `AR`) Flutter and Dart d
 
 ## Repository Structure
 
-- [`index.html`](index.html), [`css/`](css/), [`js/`](js/) — Bilingual (`EN` / `AR`) interactive portfolio with dark/light theme, interactive terminal, live GitHub repositories integration, and 3D skills cloud
+- [`index.html`](index.html), [`css/`](css/), [`js/`](js/) — Bilingual (`EN` / `AR`) interactive portfolio with dark/light theme, interactive terminal (`Ctrl + \``), live GitHub repositories integration, and 3D skills cloud
 - [`ats-cv.html`](ats-cv.html) — Print-ready ATS-friendly CV
 - [`Ahmed_ElDardery_Flutter_CV_EN2.pdf`](Ahmed_ElDardery_Flutter_CV_EN2.pdf) — PDF version of the Flutter Developer CV
 - [`manifest.json`](manifest.json) & [`sw.js`](sw.js) — Progressive Web App (PWA) configuration
 - [`assets/downloads/app-release.apk`](assets/downloads/app-release.apk) — MediNear Flutter demo APK
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-footer.svg?v=2" alt="Built with Flutter and Dart" width="100%" />
+</div>
