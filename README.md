@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-hero.svg?v=2" alt="Ahmed M. ElDardery — Flutter & Dart Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-hero.svg?v=3" alt="Ahmed M. ElDardery — Flutter & Dart Developer" width="100%" />
 </div>
 
 <br/>
@@ -14,6 +14,7 @@
   <a href="https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/"><img src="https://img.shields.io/badge/Live_Portfolio-02569B?style=for-the-badge&logo=flutter&logoColor=54C5F8" alt="Live Portfolio"/></a>
   <a href="https://ahmedmeldardery.github.io/Ahmed-M.-ElDardery/ats-cv.html"><img src="https://img.shields.io/badge/ATS_Printable_CV-0175C2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="ATS Printable CV"/></a>
   <a href="https://linkedin.com/in/a-m-eldardery-2a7aa33a3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+  <a href="https://wa.me/201206118438"><img src="https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMCAwLTguNiAxNS4xTDIgMjJsNS0xLjNBMTAgMTAgMCAxIDAgMTIgMnptNS44IDE0LjJjLS4yLjctMS40IDEuMy0yIDEuNC0uNS4xLTEuMi4xLTEuOS0uMS0uNS0uMS0xLjEtLjMtMS45LS43LTMuMy0xLjQtNS41LTQuOC01LjctNS0uMi0uMi0xLjQtMS44LTEuNC0zLjQgMC0xLjYuOC0yLjQgMS4xLTIuOC4zLS4zLjctLjQuOS0uNGguN2MuMiAwIC41IDAgLjcuNi4zLjcuOSAyLjIgMSAyLjQuMS4yLjEuNCAwIC42LS4xLjItLjIuNC0uMy41bC0uNS42Yy0uMi4yLS4zLjQtLjEuNy4yLjQgMSAxLjcgMi4yIDIuNyAxLjUgMS4zIDIuNyAxLjcgMy4xIDEuOS40LjIuNi4xLjgtLjEuMi0uMiAxLTEuMSAxLjItMS41LjMtLjQuNS0uMy44LS4yLjQuMSAyLjIgMSAyLjUgMS4yLjQuMi42LjMuNy40LjEuMi4xLjktLjEgMS42eiIvPjwvc3ZnPg%3D%3D" alt="WhatsApp"/></a>
   <a href="mailto:ahmedeldarderiamed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=54C5F8" alt="Email"/></a>
   <a href="https://github.com/AhmedMElDardery/Ahmed-M.-ElDardery/raw/main/assets/downloads/app-release.apk"><img src="https://img.shields.io/badge/MediNear_APK-00897B?style=for-the-badge&logo=android&logoColor=white" alt="Download MediNear APK"/></a>
 </div>
@@ -53,6 +54,12 @@
 
 <br/>
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,postman,sqlite,react,redux,nodejs,figma,html,css,js,python" alt="Tech Stack Icons" />
+</div>
+
+<br/>
+
 | Category | Technologies & Practices |
 | :--- | :--- |
 | **Core Mobile** | Flutter, Dart, Material 3, Responsive UI, Asynchronous Programming, JSON Handling, Arabic/English Localization (`RTL` / `LTR`), Git & GitHub |
@@ -63,6 +70,12 @@
 ---
 
 ## Featured Flutter Experience & Projects
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-showcase.svg?v=1" alt="MediNear Animated 3-Screen Flutter Feature Showcase" width="100%" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-arch.svg?v=2" alt="Flutter Clean Architecture & MediNear UI Preview" width="100%" />
